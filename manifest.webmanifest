@@ -1,0 +1,14 @@
+{
+  "id": "./", "name": "Post Studio", "short_name": "Post Studio",
+  "description": "Criação e edição de posts para redes sociais, direto no dispositivo.",
+  "lang": "pt-BR", "dir": "ltr", "start_url": "./", "scope": "./",
+  "display": "standalone", "orientation": "any", "theme_color": "#1b1b1b", "background_color": "#1b1b1b",
+  "categories": ["design", "photo", "productivity"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [{ "name": "Modelos", "url": "./#/modelos" }, { "name": "Projetos", "url": "./#/projetos" }]
+}
